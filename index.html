@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeh Pamungkas | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Galeh Pamungkas - Full Stack Developer specializing in Laravel 12, React.js, MySQL, Python, and Flutter." />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Google Fonts: DM Mono, Manrope, Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Warm Glow & Subtle Studio Canvas Grid -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+
+  <!-- Multi-Cursor Collaborative Canvas Layer -->
+  <div class="d-layer" id="cursorLayer" aria-hidden="true"></div>
+
+  <!-- Site Header -->
+  <header class="site-header d" id="siteHeader">
+    <a class="logo" href="#home" aria-label="Galeh Pamungkas">
+      Galeh <span>Pamungkas</span>
+    </a>
+
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">home</a>
+      <a href="#about" class="nav-link">about</a>
+      <a href="#services" class="nav-link">services</a>
+      <a href="#projects" class="nav-link">work</a>
+      <a href="#certificates" class="nav-link">certificates</a>
+      <a href="#contact" class="nav-link">contact</a>
+      <a href="#contact" class="nav-cta">
+        <span>Let's talk</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </nav>
+
+    <div class="header-right">
+      <a href="mailto:galehpamungkas145@gmail.com" class="availability-pill" title="Status: Open for opportunities">
+        <span class="avail-dot"></span>
+        <span>Available for projects</span>
+      </a>
+      <button class="menu-button" id="menuBtn" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-one d" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two d" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <div class="availability d">
+          <span class="avail-pulse"></span>
+          <span>Available for selected projects</span>
+          <span class="year-badge">2026</span>
+        </div>
+
+        <p class="eyebrow d">
+          <i class="fa-solid fa-code"></i> FULL STACK DEVELOPER · INDONESIA
+        </p>
+
+        <h1 class="hero-title d">
+          I build digital<br />products that <em>feel right.</em>
+        </h1>
+
+        <p class="hero-description d">
+          Saya membantu ide tumbuh menjadi produk digital yang <strong>berguna, indah,</strong> dan benar-benar disukai pengguna dengan arsitektur kode yang scalable.
+        </p>
+
+        <!-- Tech Stack Bar -->
+        <div class="hero-tech-pills d">
+          <span class="tech-pill"><i class="fa-brands fa-laravel"></i> Laravel 12</span>
+          <span class="tech-pill"><i class="fa-brands fa-react"></i> React.js</span>
+          <span class="tech-pill"><i class="fa-solid fa-database"></i> MySQL</span>
+          <span class="tech-pill"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="tech-pill"><i class="fa-solid fa-mobile-screen"></i> Flutter</span>
+        </div>
+
+        <div class="hero-actions d">
+          <a href="#projects" class="button button-primary">
+            <span>Explore my work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="img/CV-Galeh Pamungkas_New.pdf" class="button button-outline" download>
+            <i class="fa-solid fa-download"></i>
+            <span>Download CV</span>
+          </a>
+          <a href="#contact" class="text-button">
+            <span>Let's talk</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art d">
+        <div class="art-label label-top">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>creative engineering</span>
+        </div>
+
+        <div class="portrait-frame">
+          <div class="portrait-backdrop"></div>
+          <img src="img/foto_saya.jpeg" alt="Galeh Pamungkas" id="heroPhoto" onerror="this.onerror=null;this.src='img/foto_profile.png'" />
+
+          <div class="portrait-overlay">
+            <span>currently crafting</span>
+            <b id="roleText">Experiences</b>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="float-badge badge-1"><i class="fa-brands fa-laravel"></i> Laravel 12</div>
+          <div class="float-badge badge-2"><i class="fa-brands fa-react"></i> React UI</div>
+          <div class="float-badge badge-3"><i class="fa-solid fa-shield-halved"></i> Clean Code</div>
+        </div>
+
+        <div class="code-chip">&lt;code /&gt; <span>clean &amp; modular</span></div>
+
+        <div class="art-label label-bottom">
+          <div class="label-bottom-icon"><i class="fa-solid fa-bolt"></i></div>
+          <div>
+            <span class="exp-num">3+ years of</span>
+            <b>making ideas real.</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+      <div class="section-tag d">
+        <span class="tag-num">01</span>
+        <span class="tag-label">ABOUT ME</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-heading-col d">
+          <h2>Code with logic.<br /><em>Design with empathy.</em></h2>
+          <div class="about-quote-card">
+            <span class="quote-chip">Philosophy</span>
+            <p>
+              "Software terbaik tercipta saat logika rekayasa bertemu dengan pemahaman mendalam atas kenyamanan pengguna."
+            </p>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="lead d">
+            Saya <strong>Galeh</strong>, Full Stack Developer yang percaya bahwa produk terbaik lahir di persimpangan antara teknologi yang kokoh dan desain manusiawi.
+          </p>
+          <p class="about-bio d">
+            Saya bekerja dengan <strong>Laravel 12, MySQL, Python, PHP, dan JavaScript</strong> untuk membangun aplikasi web yang scalable, serta <strong>React.js, Flutter, dan Dart</strong> untuk antarmuka web dan mobile. Fokus saya bukan sekadar membuat sesuatu bekerja, tetapi membuatnya terasa tepat dan responsif.
+          </p>
+
+          <div class="stats">
+            <div class="stat-item d">
+              <strong><span class="counter" data-target="3">0</span><span>+</span></strong>
+              <small>Years experience</small>
+            </div>
+            <div class="stat-item d">
+              <strong><span class="counter" data-target="8">0</span><span>+</span></strong>
+              <small>Projects shipped</small>
+            </div>
+            <div class="stat-item d">
+              <strong><span class="counter" data-target="2">0</span></strong>
+              <small>Certifications</small>
+            </div>
+            <div class="stat-item d">
+              <strong>100<span>%</span></strong>
+              <small>Commitment</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Principles -->
+      <div class="principles">
+        <div class="principle-card d">
+          <span class="principle-num">01</span>
+          <b>Stay curious</b>
+          <p>Selalu belajar, selalu bertanya, dan tidak cepat puas dengan solusi biasa.</p>
+        </div>
+        <div class="principle-card d">
+          <span class="principle-num">02</span>
+          <b>Make it matter</b>
+          <p>Setiap baris kode dan keputusan arsitektur harus memberi nilai nyata bagi pengguna.</p>
+        </div>
+        <div class="principle-card d">
+          <span class="principle-num">03</span>
+          <b>Details count</b>
+          <p>Hal kecil, performa micro-detik, dan kerapihan detail menciptakan pengalaman besar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section d" id="services">
+      <div class="section-heading d">
+        <div>
+          <div class="section-tag light">
+            <span class="tag-num">02</span>
+            <span class="tag-label">WHAT I DO</span>
+          </div>
+          <h2>From first sketch<br />to <em>final product.</em></h2>
+        </div>
+        <p>Satu partner terpercaya untuk memikirkan, merancang, dan membangun produk digital Anda dari hulu ke hilir.</p>
+      </div>
+
+      <div class="service-grid" id="serviceGrid"></div>
+
+      <div class="tool-row d">
+        <span>MY DAILY TOOLS</span>
+        <div id="toolList"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+      <div class="section-heading dark-heading d">
+        <div>
+          <div class="section-tag">
+            <span class="tag-num">03</span>
+            <span class="tag-label">SELECTED WORK</span>
+          </div>
+          <h2>A few things<br />I'm <em>proud of.</em></h2>
+        </div>
+        <p>Setiap proyek adalah kolaborasi terpadu antara strategi, desain estetis, dan engineering.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="project-filters d" id="projectFilters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack &amp; CMS</button>
+        <button class="filter-btn" data-filter="dashboard">Dashboard &amp; HR</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce &amp; Booking</button>
+      </div>
+
+      <div class="project-list" id="projectList"></div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section class="certificates section" id="certificates">
+      <div class="certificate-intro d">
+        <div class="section-tag light">
+          <span class="tag-num">04</span>
+          <span class="tag-label">CREDENTIALS</span>
+        </div>
+        <h2>Always learning.<br /><em>Always evolving.</em></h2>
+        <p>Teknologi terus bergerak maju. Saya juga. Beberapa validasi resmi dari perjalanan belajar saya.</p>
+
+        <div class="cert-stats-box">
+          <div class="cs-row">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <strong>BNSP Competency Certified</strong>
+              <small>Badan Nasional Sertifikasi Profesi</small>
+            </div>
+          </div>
+          <div class="cs-row">
+            <i class="fa-solid fa-certificate"></i>
+            <div>
+              <strong>Python Certified</strong>
+              <small>Data structures, logic, and algorithms</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="certificate-list" id="certList"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+      <div class="contact-copy d">
+        <div class="section-tag light">
+          <span class="tag-num">05</span>
+          <span class="tag-label">START A PROJECT</span>
+        </div>
+        <h2>Have an idea?<br /><em>Let's make it real.</em></h2>
+        <p>Ceritakan apa yang sedang Anda pikirkan. Saya siap mendengarkan dan membantu menemukan cara terbaik untuk mewujudkannya.</p>
+
+        <div class="email-link d" id="emailCopyBtn" title="Click to copy email">
+          <span class="email-icon"><i class="fa-regular fa-envelope"></i></span>
+          <div class="email-details">
+            <small>DROP ME AN EMAIL (CLICK TO COPY)</small>
+            <b id="emailText">galehpamungkas145@gmail.com</b>
+          </div>
+          <span class="copy-badge" id="copyBadge">Copy <i class="fa-regular fa-copy"></i></span>
+        </div>
+      </div>
+
+      <div class="contact-form-box d">
+        <div class="form-header-bar">
+          <div class="window-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="form-header-text">send_message.sh</span>
+        </div>
+
+        <form id="contactForm">
+          <label>
+            <span>Your name</span>
+            <input name="name" required placeholder="Nama lengkap" autocomplete="name" />
+          </label>
+          <label>
+            <span>Email address</span>
+            <input name="email" type="email" required placeholder="email@anda.com" autocomplete="email" />
+          </label>
+          <label>
+            <span>Tell me about your project</span>
+            <textarea name="message" required rows="4" placeholder="Saya ingin membuat..."></textarea>
+          </label>
+          <button class="button button-primary" type="submit">
+            <span>Send inquiry</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="d" id="siteFooter">
+    <div class="footer-top d">
+      <div class="footer-brand">
+        <a class="logo" href="#home">Galeh <span>Pamungkas</span></a>
+        <p>Designing with purpose.<br />Building with care and precision.</p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Work</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/galehpamungkas-dev/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/galehpamungkass_/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:galehpamungkas145@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom d">
+      <span>© 2026 GALEH PAMUNGKAS. ALL RIGHTS RESERVED.</span>
+      <span class="footer-status"><span class="status-dot"></span> Crafted with attention to detail</span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
